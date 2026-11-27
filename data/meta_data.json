@@ -39,11 +39,11 @@
     }
   },
   "ticket_counts": {
-    "waiting_for_human_review": 3,
+    "waiting_for_human_review": 2,
     "waiting_for_llm_review": 0,
-    "assigned": 32,
+    "assigned": 33,
     "rejected": 1,
-    "human_review_training_examples": 3
+    "human_review_training_examples": 5
   },
   "assignment_groups": [
     "DWE Remote AV conference Support",
